@@ -39,8 +39,8 @@
     "category": "Front-End Development",
     "name": "HTML / CSS",
     "years": "5 years",
-    "percent": "80%",
-    "pctClass": "skill-80",
+    "percent": "90%",
+    "pctClass": "skill-90",
     "subcaption": {
       "en": "Responsive Web Interface Development",
       "ja": "レスポンシブ Web インターフェース開発"
@@ -56,8 +56,8 @@
     "category": "Full-Stack Web Development",
     "name": "JavaScript / TypeScript",
     "years": "3 years",
-    "percent": "70%",
-    "pctClass": "skill-70",
+    "percent": "80%",
+    "pctClass": "skill-80",
     "subcaption": {
       "en": "Interactive Web Application Development",
       "ja": "インタラクティブな Web アプリ開発"
@@ -124,8 +124,8 @@
     "category": "Modern Web Frameworks",
     "name": "React / Next.js",
     "years": "1 year",
-    "percent": "50%",
-    "pctClass": "skill-50",
+    "percent": "70%",
+    "pctClass": "skill-70",
     "subcaption": {
       "en": "Full-Stack Development",
       "ja": "フルスタック開発"
