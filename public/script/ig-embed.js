@@ -12,6 +12,7 @@ const isShowProfileBiography = true; // プロフィールの自己紹介文の�
 const isShowFollow = false; // フォロワー / フォロー数の表示/非表示
 const isShowVisitProfileButton = false; // プロフィールのVisitボタンの表示/非表示
 const displayPostsMode = 2; // 投稿の表示方法: 1=グリッド（既存）, 2=カード, 3=ウィンドウ
+const isRandomPick = true; // 取得した最新投稿（動画除く）からランダムに DEFAULT_PAGE_SIZE 件を選び、新しい順で表示
 
 const DEFAULT_PAGE_SIZE = 6;
 const MEDIA_PAGE_LIMIT = 5;
@@ -220,6 +221,18 @@ async function fetchInstagramMediaItems() {
 
   return filtered;
 }
+
+// 投稿をランダムに count 件選び（Fisher–Yates シャッフル）、新しい順に並べ直す
+const pickRandomPosts = (posts, count) => {
+  const pool = [...posts];
+  for (let i = pool.length - 1; i > 0; i--) {
+    const j = Math.floor(Math.random() * (i + 1));
+    [pool[i], pool[j]] = [pool[j], pool[i]];
+  }
+  return pool
+    .slice(0, count)
+    .sort((a, b) => (Date.parse(b.timestamp) || 0) - (Date.parse(a.timestamp) || 0));
+};
 
 async function fetchInstagramProfile() {
   const response = await fetch(buildProfileUrl(), { cache: "no-cache" });
@@ -923,6 +936,9 @@ async function loadIgEmbed() {
 
   try {
     items = await fetchInstagramMediaItems();
+    if (isRandomPick) {
+      items = pickRandomPosts(items, DEFAULT_PAGE_SIZE);
+    }
     nextRenderIndex = 0;
 
     // displayMode = 3 の場合は4件のみに制限

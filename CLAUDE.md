@@ -152,6 +152,8 @@ ig-embed.js  →  jQuery  →  Swiper(bundle)  →  headerScroll.js  →  script
 - **`script/ig-embed.js`** … Instagram プロキシから投稿とプロフィールを取得して `#ig-root` 内に描画。
   ファイル冒頭の `isShow*` 定数群（`isShowCaption`, `isShowLikeCount`, `displayPostsMode` など）で表示項目を制御。
   `displayPostsMode = 2`（カード＝スライダー表示）が現在の設定。
+  投稿は最新 18 件（`MAX_MEDIA_ITEMS`、プロキシは 1 リクエスト 5 件固定で `limit` 指定は無視される）を取得し、
+  動画を除いてから `isRandomPick = true` でランダムに 6 件（`DEFAULT_PAGE_SIZE`）選び、新しい順に表示する。
 - **`script/hundred.js`** … 100 THINGS ページ（`100/`・`ja/100/`）専用。`initHeaderScroll(#likes-header,
   { hideMinY: 80 })` の呼び出しと、モバイルメニュー開閉（`#likes-mobile-menu` に `.open`）。
   100 ページは `headerScroll.js` → `hundred.js` の2本だけを読み込む（`script.js` は Swiper 等

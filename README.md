@@ -91,7 +91,8 @@ npm run dev          # sass --watch + eleventy --serve  →  http://localhost:80
 ### Sections
 
 Main page: Main visual (video) · Profile · Skills · History (Swiper timeline) · Works (5 projects, modal details) ·
-Gallery (Instagram) · 100 Things (preview → `/100/`) · Contact (Formspree) · Footer.
+Gallery (Instagram — 6 random picks from the latest 18 posts, newest first) · 100 Things (preview → `/100/`) ·
+Contact (Formspree) · Footer.
 
 ### Themes
 
@@ -192,7 +193,8 @@ npm run dev          # sass --watch と eleventy --serve を並行起動 → htt
 ### セクション
 
 トップページ: メインビジュアル（動画）・Profile・Skills・History（Swiper タイムライン）・
-Works（案件 5 件、モーダルで詳細）・Gallery（Instagram）・100 Things（予告 →『/100/』）・
+Works（案件 5 件、モーダルで詳細）・Gallery（Instagram。最新 18 件からランダムに 6 件、新しい順）・
+100 Things（予告 →『/100/』）・
 Contact（Formspree）・Footer。
 
 ### テーマ
