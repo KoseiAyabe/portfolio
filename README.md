@@ -1,6 +1,6 @@
 # Portfolio — Kosei Ayabe
 
-Personal portfolio website of Kosei Ayabe, a software engineer based in Canada.
+Personal portfolio website of Kosei Ayabe, a software engineer currently based in New Zealand.
 A hand-built **static site** (plain HTML / SCSS / vanilla JS, no framework, no bundler).
 
 **Live:** <https://ayb-fixed-stars.work/> ・ 日本語版 <https://ayb-fixed-stars.work/ja/>

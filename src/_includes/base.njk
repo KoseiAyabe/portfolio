@@ -299,7 +299,7 @@
     <footer id="footer">
       <div class="footer-area">
         {{ ui.snsFooter(site, locale) }}
-        <p class="copyright">{{ t.copyright | safe }}</p>
+        <p class="copyright">&copy; <span id="copyright-year">{{ copyrightYear }}</span> {{ t.copyright | safe }}</p>
       </div>
     </footer>
 

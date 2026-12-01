@@ -21,10 +21,10 @@
     },
     "profileImgAlt": "Profile Image",
     "profileName": "Kosei&nbsp;Ayabe",
-    "profileText": "Hi, I'm Kosei — a software engineer currently based in Canada.<br />I was born in 1997 in Shizuoka, Japan, and studied computer science at university.<br />After graduation, I joined a major system integration company, where I worked as a systems engineer for about two and a half years.<br />In January 2023, I decided to take the leap and started my career as a freelancer.<br />Outside of work, I love traveling, saunas, reading books, and enjoying manga and anime.<br />I'm also into board sports like skateboarding, surfing, and snowboarding.<br />Recently, I've been studying English a lot.",
+    "profileText": "Hi, I'm Kosei — a software engineer currently based in New Zealand.<br />I was born in 1997 in Shizuoka, Japan, and studied computer science at university.<br />After graduation, I joined a major system integration company, where I worked as a systems engineer for about two and a half years.<br />In January 2023, I decided to take the leap and started my career as a freelancer.<br />Outside of work, I love traveling, saunas, reading books, and enjoying manga and anime.<br />I'm also into board sports like skateboarding, surfing, and snowboarding.<br />Recently, I've been studying English a lot.",
     "worksVisit": "Visit Site ↗",
     "contact": {
-      "intro": "Thanks for watching!<br />Please feel free to contact us for a quote or to discuss your project!",
+      "intro": "Thanks for watching!<br />Please feel free to contact me for a quote or to discuss your project!",
       "nameLabel": "Name",
       "emailLabel": "Email",
       "messageLabel": "Your Message",
@@ -34,7 +34,7 @@
       "desc": "100 things that make me who I am.",
       "cta": "VIEW ALL 100 →"
     },
-    "copyright": "&copy; 2026 Kosei Ayabe All rights reserved.",
+    "copyright": "Kosei Ayabe All rights reserved.",
     "hundred": {
       "back": "Portfolio",
       "navTitle": "100 Things",
@@ -72,7 +72,7 @@
     },
     "profileImgAlt": "Profile Image",
     "profileName": "Kosei&nbsp;Ayabe",
-    "profileText": "1997年、静岡県生まれ。<br />現在はカナダでエンジニアとして働いています。<br />大学でコンピューターサイエンスを専攻し、新卒で大手SIer企業に入社。<br />入社後約2年半、SEとして業務経験を積み、2023年1月からフリーランスとして活動をスタート。<br />趣味は旅行とサウナと読書、漫画とアニメです。<br />スケート、サーフィン、スノーボードなど横乗りのスポーツも好きです。<br />最近は英語学習、AIを使ったWebアプリケーションの制作にハマってます。",
+    "profileText": "1997年、静岡県生まれ。<br />現在はニュージーランドに住みながら、リモートでエンジニアとして働いています。<br />大学でコンピューターサイエンスを専攻し、新卒で大手SIer企業に入社。<br />入社後約2年半、SEとして業務経験を積み、2023年1月からフリーランスとして活動をスタート。<br />趣味は旅行とサウナと読書、漫画とアニメです。<br />スケート、サーフィン、スノーボードなど横乗りのスポーツも好きです。<br />最近は英語学習、AIを使ったWebアプリケーションの制作にハマってます。",
     "worksVisit": "サイトを見る ↗",
     "contact": {
       "intro": "最後まで閲覧頂きありがとうございました。<br />お見積もりや案件のご相談など、お気軽にお問い合わせください！",
@@ -85,7 +85,7 @@
       "desc": "自分を形成する100のこと",
       "cta": "すべて見る →"
     },
-    "copyright": "&copy; 2026 Kosei Ayabe All rights reserved.",
+    "copyright": "Kosei Ayabe All rights reserved.",
     "hundred": {
       "back": "Portfolio",
       "navTitle": "100 Things",

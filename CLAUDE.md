@@ -35,7 +35,7 @@ portfolio/
 │       ├── meta.json             ← ページ×ロケール別 title / description / og
 │       ├── i18n.json             ← UI 文字列・本文（{ en: {...}, ja: {...} }）
 │       ├── skills.json           ← SKILL 10 件（アイコン markup 共通、text は en/ja）
-│       ├── timeline.json         ← HISTORY 6 件（画像共通、title/text は en/ja）
+│       ├── timeline.json         ← HISTORY 7 件（画像共通、title/text は en/ja）
 │       ├── works.json            ← WORKS 5 件（thumb/badges/url 共通、title/description は en/ja）
 │       ├── ticker.json           ← 100 THINGS プレビューの流れる帯（画像×alt、24×2 トラック）
 │       └── hundred.json          ← 100 THINGS ページの 100 件（n/label/wide/image + en/ja の title/desc/alt）
@@ -69,7 +69,7 @@ portfolio/
     │   └── modaal.js             Modaal 本体（ベンダー、jQuery プラグイン）
     └── images/
         ├── profile.png
-        ├── timeline/             HISTORY セクション用（6枚）
+        ├── timeline/             HISTORY セクション用（7枚。WebP・幅1920px・メタデータ除去済み）
         ├── works/                WORKS セクション用（6枚）
         ├── icon/                 favicon / SNS アイコン（svg・png）
         └── 100/                  「100 THINGS」用（約100枚。番号ズレ・未使用の重複あり。後述）
@@ -144,6 +144,8 @@ ig-embed.js  →  jQuery  →  Swiper(bundle)  →  headerScroll.js  →  script
   - スキルバーのアニメーション（IntersectionObserver、`.skill-fill` に `.animate` 付与）
   - スキルボックスのクリックで詳細（`.skill-details`）を一括開閉
   - Swiper（`.timeline .swiper-container`）初期化。768px 未満は横方向、以上は縦方向
+  - フッターのコピーライト年（`#copyright-year`）を**日本時間**で更新。ビルド時の値は
+    `eleventy.config.mjs` の global data `copyrightYear`（同じく JST）。`i18n.json` の `copyright` は年を含まない
   - ハンバーガーメニュー（`.mobile-menu` に `.open`）
 - **`script/themeSwitcher.js`** … `<html data-theme>` の切替と、テーマに応じた背景動画（R2）の差し替え。
   `.mode-btn`（ナビ／モバイルメニューのテーマボタン）のクリックを購読。**ページ読み込みのたびにランダムでテーマを選択**（永続化なし）。
@@ -162,7 +164,7 @@ ig-embed.js  →  jQuery  →  Swiper(bundle)  →  headerScroll.js  →  script
 1. `#mainvisual` … 背景動画（`#main-video`）＋タイトル＋タイピングテキスト
 2. `#profile` … 自己紹介文＋SNS リンク（`.fas_sns_circlecolor`）
 3. `#skill` … スキル 10 件。`.skill-box` ごとにバー（`.skill-90` 等の % クラス）＋クリックで詳細
-4. `#timeline-section` … HISTORY。Swiper。タイトルスライド＋年代スライド 6 枚（`data-year`）
+4. `#timeline-section` … HISTORY。Swiper。タイトルスライド＋年代スライド 7 枚（`data-year`）
 5. `#works` … 制作事例 5 件（HANA\*HANA / negura campground / Queue management / IELTS Writing Lab / Aina）。
    各カードに Modaal のインラインモーダル（`#work-modal-*`, `display:none`）
 6. `#gallery` … Instagram 埋め込み（`#ig-root` > `#ig-title` / `#ig-profile` / `#ig-embed`）

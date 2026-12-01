@@ -5,6 +5,12 @@ export default function (eleventyConfig) {
   eleventyConfig.addWatchTarget("public/css/");
   eleventyConfig.addWatchTarget("public/script/");
 
+  // Footer copyright year at build time, in Japan time (JST). script.js refreshes it
+  // in the browser with the same rule, so it rolls over at 00:00 JST on Jan 1.
+  eleventyConfig.addGlobalData("copyrightYear", () =>
+    new Intl.DateTimeFormat("en", { timeZone: "Asia/Tokyo", year: "numeric" }).format(new Date()),
+  );
+
   return {
     dir: {
       input: "src",

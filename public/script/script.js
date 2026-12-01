@@ -145,6 +145,13 @@ document.addEventListener('DOMContentLoaded', () => {
   });
 });
 
+// フッターのコピーライト年（閲覧者の端末のタイムゾーンに関係なく日本時間で判定）
+document.addEventListener('DOMContentLoaded', () => {
+  const yearEl = document.getElementById('copyright-year');
+  if (!yearEl) return;
+  yearEl.textContent = new Intl.DateTimeFormat('en', { timeZone: 'Asia/Tokyo', year: 'numeric' }).format(new Date());
+});
+
 // ハンバーガーメニュー
 document.addEventListener('DOMContentLoaded', function() {
   const hamburger = document.querySelector('.hamburger-menu');

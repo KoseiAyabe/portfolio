@@ -4,7 +4,7 @@
   "entries": [
     {
       "year": "1997",
-      "image": "born.jpg",
+      "image": "born.webp",
       "title": { "en": "Born in Shizuoka", "ja": "静岡県に生まれる" },
       "text": {
         "en": "Born in a small town in Shizuoka prefecture Japan.<br />As a kid, I was always outside or playing video games. Got hooked on skateboarding in junior and senior high.<br />I played volleyball in school clubs.<br />Around that time, I started vaguely dreaming about running my own business someday.",
@@ -13,7 +13,7 @@
     },
     {
       "year": "2016",
-      "image": "college.jpg",
+      "image": "college.webp",
       "title": { "en": "Entered IT Faculty", "ja": "大学入学" },
       "text": {
         "en": "When I got my first iPod Touch in middle school, I was amazed by what technology could do.<br />As the internet, social media, and apps grew, I became interested in becoming an engineer.<br />Although I focused more on sports than school in high school, I studied hard for the entrance exams and got into my top-choice university.",
@@ -22,7 +22,7 @@
     },
     {
       "year": "2020",
-      "image": "jobstart.jpg",
+      "image": "jobstart.webp",
       "title": { "en": "Graduated and Started Career", "ja": "大学卒業、就職" },
       "text": {
         "en": "Graduated and joined a major system integration company as a new graduate.<br />Just as I started my career, COVID-19 hit and I began working fully remotely.<br />Over the next two and a half years, I moved around Japan—Chiba, Kumamoto, Hiroshima.",
@@ -30,8 +30,8 @@
       }
     },
     {
-      "year": "2022",
-      "image": "freelancer.avif",
+      "year": "2023",
+      "image": "freelancer.webp",
       "title": { "en": "Became a Freelancer", "ja": "フリーランスに転身" },
       "text": {
         "en": "Having joined the company to build my professional experience, I left after about two and a half years.<br />I had always wanted to work in Tokyo, so I moved there after quitting and started out as a freelance engineer.<br />I realized that technical skills alone weren’t enough to stand out in the freelance world.<br />After a lot of thinking, I set my sights on learning English and working as an engineer abroad.",
@@ -40,7 +40,7 @@
     },
     {
       "year": "2024",
-      "image": "studyabroad.jpeg",
+      "image": "studyabroad.webp",
       "title": { "en": "Studied in Cebu", "ja": "語学留学" },
       "text": {
         "en": "I studied English while working as a freelancer, but I wanted to improve more.<br />So I spent three months studying abroad in Cebu, Philippines.<br />I loved living overseas and making friends from different countries,<br />so I decided to go on a working holiday the following year.",
@@ -49,11 +49,20 @@
     },
     {
       "year": "2025",
-      "image": "canada.jpg",
+      "image": "canada.webp",
       "title": { "en": "Working Holiday in Canada", "ja": "カナダワーホリ" },
       "text": {
         "en": "North America is one of the world’s leading tech regions,<br />so I chose Canada to improve both my technical skills and English.<br />I moved to Vancouver in July 2025 and got a job as an engineer that December.<br />This was the start of the career abroad I had always dreamed.",
-        "ja": "世界のテクノロジーをリードする北米で、技術力と英語力を伸ばしたいと考え、カナダへ行くことを決意。<br />2025年の7月からカナダのバンクーバーに滞在中<br />奇跡的に同年12月にエンジニアとして働けることになり<br />念願だった海外エンジニアとしてのキャリアをスタート"
+        "ja": "世界のテクノロジーをリードする北米で、技術力と英語力を伸ばしたいと考え、カナダへ行くことを決意。<br />2025年の7月からカナダのバンクーバーでワーホリ生活をスタート<br />奇跡的に同年12月にエンジニアとして働けることになり<br />念願だった海外エンジニアとしてのキャリアをスタート"
+      }
+    },
+    {
+      "year": "2026",
+      "image": "newzealand.webp",
+      "title": { "en": "Working Holiday in New Zealand", "ja": "ニュージーランドワーホリ" },
+      "text": {
+        "en": "In September 2026, I returned to Japan from Canada to prepare for a working holiday in Australia.<br />When I found out the visa application would take a long time, I decided to go to New Zealand instead.<br />I started living in Auckland, New Zealand, in November 2026.",
+        "ja": "2026年9月にオーストラリアにワーホリをするために、カナダから日本に帰国。<br />ビザの申請に時間がかかることがわかり、オーストラリアに行く代わりにニュージーランドに行くことに。<br />2026年11月からニュージーランドのオークランドで生活をスタート"
       }
     }
   ]
