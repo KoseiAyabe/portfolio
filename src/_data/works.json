@@ -58,5 +58,17 @@
       "en": "I developed the homepage and logo for Aina Yoga Pilates Studio in Tsudanuma, Chiba.<br />Using WordPress as the base, I created the TOP page and SERVICE page using PHP coding.<br />",
       "ja": "千葉県津田沼市にあるヨガ・ピラティススタジオのホームページとロゴ制作をご担当させていただきました。<br />WordPressをベースにTOPページとSERVICEページはPHPでコーディングして作成しました。<br />"
     }
+  },
+  {
+    "id": "vanbase",
+    "thumb": "work_vanbase.jpg",
+    "thumbAlt": "VanBase",
+    "badges": ["Next.js", "React", "TypeScript", "Supabase", "Tailwind CSS"],
+    "title": { "en": "VanBase", "ja": "VanBase" },
+    "url": "https://vanbase.vercel.app/",
+    "description": {
+      "en": "A classifieds site for Japanese residents in Vancouver, covering rentals, jobs, and buy &amp; sell.<br />When I started my working holiday in Vancouver, I found the existing services hard to use while looking for housing and work and gathering information, so I decided to build my own. It was also a way to learn Next.js, React and Supabase.<br />It is designed mobile-first, so it feels as intuitive as a social media app on a smartphone, and it presents listings in a clear, organized way. Features such as search, filters, and photo posts were built from a user's point of view.<br />Beyond the look and the features, I paid close attention to architecture and security, including database-level access control (RLS) and passwordless login.<br />I originally planned to run it as a real service, but with little time left in Vancouver, I decided to publish it as a portfolio project instead. All listings on the site are fictional sample data.",
+      "ja": "カナダ・バンクーバーに住む日本人向けの、賃貸・仕事・売買の掲示板サイトです。<br />バンクーバーでワーホリを始めた頃、既存のサービスで家や仕事を探したり情報を集めたりする中で使いにくさを感じたことをきっかけに制作しました。Next.js・React・Supabaseの習得も兼ねて制作しました。<br />モバイルファーストで設計し、スマートフォンでもSNSのように直感的に操作でき、かつ情報が整理されて見やすい画面を目指しました。検索・絞り込みや写真付きの投稿など、機能も利用者目線で実装したつもりです。<br />見た目や機能だけでなく、データベース側でのアクセス制御（RLS）やパスワード不要のログインなど、アーキテクチャやセキュリティの設計にもこだわりました。<br />当初は自分でサービスとして運営する予定でしたが、バンクーバーでの滞在期間が残りわずかとなったため運営は見送り、ポートフォリオとして公開しています。掲載している投稿はすべて架空のサンプルデータです。"
+    }
   }
 ]
